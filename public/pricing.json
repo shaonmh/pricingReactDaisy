@@ -1,0 +1,36 @@
+[
+  {
+    "id": "BASIC-001",
+    "name": "Basic",
+    "price": 1500,
+    "description": "Essential gym access for beginners who want a simple and affordable fitness routine.",
+    "features": [
+      "Gym equipment access",
+      "Locker facility",
+      "Free drinking water"
+    ]
+  },
+  {
+    "id": "STANDARD-002",
+    "name": "Standard",
+    "popular": true,
+    "price": 2800,
+    "description": "Ideal for regular gym users who want more flexibility and group training options.",
+    "features": [
+      "Full gym access",
+      "Group fitness classes",
+      "Cardio and strength zones"
+    ]
+  },
+  {
+    "id": "PREMIUM-003",
+    "name": "Premium",
+    "price": 4500,
+    "description": "Complete fitness experience with personal training, premium facilities, and 24/7 access.",
+    "features": [
+      "24/7 gym access",
+      "Personal trainer sessions",
+      "Steam and sauna facilities"
+    ]
+  }
+]
